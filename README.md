@@ -63,6 +63,16 @@ administrateur.
 - Remplissage des formulaires.
 - **Caviardage** : suppression définitive du contenu dans une copie.
 
+### À signer (application de bureau)
+
+- Ajoutez les dossiers à suivre, locaux ou partagés ; les sous-dossiers ne sont
+  pas parcourus. Le menu indique le nombre de PDF en attente.
+- Les dossiers sont vérifiés à l'ouverture et sur demande. Un rappel
+  hebdomadaire (jour et heure réglables) s'affiche si PDF Studio est ouvert, ou
+  à l'ouverture suivante.
+- Signez, enregistrez, puis choisissez où ranger le document. Rien n'est
+  déplacé ni écrasé sans votre accord.
+
 ### Transformer
 
 - **Fusionner** des PDF et des images, en ordonnant les pages.
@@ -87,6 +97,9 @@ Thèmes clair et sombre.
   récents, la dernière page lue, vos préférences d'affichage et les
   **signatures que vous choisissez de mémoriser**. Sur un poste partagé, ne
   mémorisez pas votre signature.
+- Pour la fonction « À signer », s'ajoutent la liste des dossiers suivis, le
+  dernier dossier de rangement, les réglages du rappel et le nom des fichiers
+  signés encore présents dans ces dossiers.
 
 ## Limites connues
 
@@ -108,6 +121,8 @@ Thèmes clair et sombre.
 - Les restrictions d'un PDF protégé (impression, copie…) sont ignorées par
   certains logiciels. Un mot de passe oublié ne peut pas être retrouvé.
 - Pas de conversion d'un PDF vers Word ou Excel.
+- « À signer » : un document est reconnu comme signé uniquement sur le poste
+  qui l'a signé. Remplacer l'original supprime la version non signée.
 
 ## Questions fréquentes
 

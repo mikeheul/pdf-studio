@@ -2,6 +2,15 @@
 
 Les versions les plus récentes sont en haut.
 
+## 1.4.0
+
+- **À signer** (application de bureau) : suivez les dossiers où l'on dépose les
+  documents que vous devez signer, avec un compteur dans le menu.
+- Vérification à l'ouverture et à la demande ; rappel hebdomadaire, le mercredi
+  à partir de 9 h par défaut.
+- Après signature, remplacement de l'original puis proposition de rangement
+  dans un autre dossier. L'original n'est retiré qu'après contrôle de la copie.
+
 ## 1.3.1
 
 - **Panneaux** : vignettes, menu de gauche et panneau de droite s'ouvrent et se
