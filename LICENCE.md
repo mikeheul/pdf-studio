@@ -82,11 +82,14 @@ propres licences, qui **prévalent** pour ces composants :
 | Lucide (icônes) | ISC | <https://lucide.dev/> |
 | Polices Figtree, Bricolage Grotesque, Caveat, Dancing Script, Great Vibes | SIL Open Font License 1.1 | <https://fontsource.org/> |
 | Police Homemade Apple | Apache License 2.0 | <https://fontsource.org/fonts/homemade-apple> |
+| libjpeg-turbo et libjpeg (IJG) | IJG, BSD, Zlib | <https://libjpeg-turbo.org/> |
+| Leptonica | BSD 2 clauses | <http://www.leptonica.org/> |
+| zlib, libpng, libtiff, giflib, libwebp | Licences libres propres à chacune | voir LICENCES-TIERCES.md |
 
-Les textes de licence d'Electron et de Chromium sont fournis avec l'application
-(fichiers `LICENSE.electron.txt` et `LICENSES.chromium.html`). Certains
-composants embarquent eux-mêmes d'autres bibliothèques, soumises à leurs
-licences.
+Les textes complets, y compris ceux des bibliothèques que ces composants
+intègrent, sont réunis dans [LICENCES-TIERCES.md](LICENCES-TIERCES.md), fourni
+avec l'application. Ceux de Chromium sont dans le fichier
+`LICENSES.chromium.html` de l'application.
 
 Windows, Word, Excel et les autres noms cités appartiennent à leurs
 propriétaires respectifs. L'Outil n'est ni affilié à eux ni approuvé par eux.

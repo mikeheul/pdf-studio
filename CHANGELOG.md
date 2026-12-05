@@ -2,6 +2,14 @@
 
 Les versions les plus récentes sont en haut.
 
+## 1.3.1
+
+- **Panneaux** : vignettes, menu de gauche et panneau de droite s'ouvrent et se
+  ferment en glissant, sauf si Windows demande de réduire les animations.
+- **Panneau de droite** fermé par défaut ; il s'ouvre à la demande, ou seul pour
+  saisir un texte.
+- Les textes des licences des composants tiers sont fournis avec l'application.
+
 ## 1.3.0
 
 - **Caviardage** : suppression définitive du contenu dans une copie, sans

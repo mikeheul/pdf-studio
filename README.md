@@ -132,7 +132,8 @@ plutôt l'adresse de téléchargement. Voir [LICENCE.md](LICENCE.md).
 
 © 2026 Mickaël MURMANN. Tous droits réservés sur PDF Studio. Les composants
 tiers sont soumis à leurs propres licences. Détails dans
-[LICENCE.md](LICENCE.md).
+[LICENCE.md](LICENCE.md) ; leurs textes sont réunis dans
+[LICENCES-TIERCES.md](LICENCES-TIERCES.md).
 
 L'application est fournie sans garantie : conservez vos originaux.
 
