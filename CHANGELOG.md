@@ -2,6 +2,11 @@
 
 Les versions les plus récentes sont en haut.
 
+## 1.4.1
+
+- **Correctif** : au lancement, le thème sombre s'applique avant l'affichage de la
+  fenêtre, sans éclair clair.
+
 ## 1.4.0
 
 - **À signer** (application de bureau) : suivez les dossiers où l'on dépose les
